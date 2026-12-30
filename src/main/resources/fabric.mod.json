@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "maceswap",
+  "version": "1.0.0",
+  "name": "MaceSwap",
+  "description": "Удар мечом превращается в свап на булаву",
+  "environment": "client",
+  "entrypoints": { "client": ["maceswap.MaceSwapClient"] },
+  "mixins": ["maceswap.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "~26.3", "fabric-api": "*", "java": ">=25" }
+}
